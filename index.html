@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Forest Predictions</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <h1>Random Forest Predictions</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Humidity</th>
+                <th>Temperature</th>
+                <th>Light Intensity</th>
+                <th>Prediction</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr>
+                <td>{{ row['Humidity'] }}</td>
+                <td>{{ row['Temperature'] }}</td>
+                <td>{{ row['LightIntensity'] }}</td>
+                <td>{{ row['prediction'] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
